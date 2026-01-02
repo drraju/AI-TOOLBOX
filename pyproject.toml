@@ -8,6 +8,9 @@ version = "0.1.0"
 description = "A Python library for AI tools."
 readme = "README.md"
 license = "MIT"
+dependencies = [
+    "click==8.2.1"
+]
 requires-python = ">=3.8"
 authors = [
     { name = "Raju Datla", email = "drlraju@gmail.com" }
@@ -16,3 +19,12 @@ authors = [
 [project.urls]
 homepage = "https://github.com/drraju/ai_toolbox"
 repository = "https://github.com/drraju/ai_toolbox"
+
+[project.scripts]
+ai-toolbox = "ai_toolbox.main:cli"
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.1",
+    "pytest-mock==3.14.1"
+]
