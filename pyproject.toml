@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai_toolbox"
+version = "0.1.0"
+description = "A Python library for AI tools."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+    { name = "Raju Datla", email = "drlraju@gmail.com" }
+]
+
+[project.urls]
+homepage = "https://github.com/drraju/ai_toolbox"
+repository = "https://github.com/drraju/ai_toolbox"
